@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 id="logo">أمجاد شوب</h1>
+      <ul>
+        <li><a href="index.html" data-key="home">الرئيسية</a></li>
+        <li><a href="products.html" data-key="products">المنتجات</a></li>
+        <li><a href="about.html" data-key="about">عن الشركة</a></li>
+        <li><a href="contact.html" data-key="contact" class="active">تواصل معنا</a></li>
+      </ul>
+      <button id="lang-toggle">EN</button>
+    </nav>
+  </header>
+  <main>
+    <h2 data-key="contact">تواصل معنا</h2>
+    <form action="https://formspree.io/f/your-form-id" method="POST">
+      <input type="text" name="name" placeholder="الاسم" required>
+      <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+      <textarea name="message" placeholder="رسالتك"></textarea>
+      <button type="submit" class="btn">إرسال</button>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2025 أمجاد | جميع الحقوق محفوظة</p>
+  </footer>
+</body>
+</html>
